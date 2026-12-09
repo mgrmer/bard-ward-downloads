@@ -6,8 +6,8 @@
   "assets": {
     "macos": {
       "version": "0.4.0",
-      "name": "BardWard-0.4.0-6825f0b-sha256-18557e467480401169c2501fff3a779cb9899290b34298352312c54ba6e8b6bb.dmg",
-      "url": "https://github.com/mgrmer/bard-ward-downloads/releases/download/v0.4.0/BardWard-0.4.0-6825f0b-sha256-18557e467480401169c2501fff3a779cb9899290b34298352312c54ba6e8b6bb.dmg",
+      "name": "BardWard-0.4.0-6825f0b.dmg",
+      "url": "https://github.com/mgrmer/bard-ward-downloads/releases/download/v0.4.0/BardWard-0.4.0-6825f0b.dmg",
       "size": 3435476,
       "sha256": "18557e467480401169c2501fff3a779cb9899290b34298352312c54ba6e8b6bb"
     },

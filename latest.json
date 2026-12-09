@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "version": "0.3.2",
-  "tag": "v0.3.2",
-  "publishedAt": "2026-12-01T18:25:34Z",
+  "version": "0.4.0",
+  "tag": "v0.4.0",
+  "publishedAt": "2026-12-08T21:37:25Z",
   "assets": {
     "macos": {
-      "version": "0.3.1",
-      "name": "BardWard-0.3.1-07ea7fa.dmg",
-      "url": "https://github.com/mgrmer/bard-ward-downloads/releases/download/v0.3.1/BardWard-0.3.1-07ea7fa.dmg",
-      "size": 3405045,
-      "sha256": "25492f65d3ceebc56add522fe6b8468ca997e83c50f9e63761ff0f005d7bad3d"
+      "version": "0.4.0",
+      "name": "BardWard-0.4.0-6825f0b-sha256-18557e467480401169c2501fff3a779cb9899290b34298352312c54ba6e8b6bb.dmg",
+      "url": "https://github.com/mgrmer/bard-ward-downloads/releases/download/v0.4.0/BardWard-0.4.0-6825f0b-sha256-18557e467480401169c2501fff3a779cb9899290b34298352312c54ba6e8b6bb.dmg",
+      "size": 3435476,
+      "sha256": "18557e467480401169c2501fff3a779cb9899290b34298352312c54ba6e8b6bb"
     },
     "windows": {
-      "version": "0.3.2",
-      "name": "BardWard-0.3.2-8aeb386-x64-setup.exe",
-      "url": "https://github.com/mgrmer/bard-ward-downloads/releases/download/v0.3.2/BardWard-0.3.2-8aeb386-x64-setup.exe",
-      "size": 47123008,
-      "sha256": "7d2d535cf0e00a13b35dcee5bd3c9f745b3a013936d79fb7da89a848563761a0"
+      "version": "0.4.0",
+      "name": "BardWard-0.4.0-6825f0b-x64-setup.exe",
+      "url": "https://github.com/mgrmer/bard-ward-downloads/releases/download/v0.4.0/BardWard-0.4.0-6825f0b-x64-setup.exe",
+      "size": 47093132,
+      "sha256": "546c4335e1277c0fdcb3ed889f8c23150f306f292816d4b306229473253de434"
     }
   }
 }
